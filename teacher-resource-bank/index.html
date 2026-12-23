@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#132e2a"><title>Smart Resource Hub · English Teaching</title>
+<style>
+:root{--ink:#172a27;--muted:#6B6B70;--green:#173d35;--mint:#dff4e9;--lime:#c8f169;--paper:#f7f8f5;--line:#e5eae5;--white:#fff;--shadow:0 14px 40px #173d350b;--a1:#D93036;--a1-bg:#FBE8E8;--a2:#3CDEDE;--a2-bg:#E5FAFA;--b1:#39845A;--b1-bg:#E8F4EB;--b2:#3C78D4;--b2-bg:#EAF1FC;--c1:#8B6CC4;--c1-bg:#F1EAFB}*{box-sizing:border-box}body{margin:0;background:#F5EDE0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#202124}button,input,select,textarea{font:inherit}button{cursor:pointer}.app{min-height:100vh}.topbar{height:76px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 clamp(18px,5vw,72px);gap:18px}.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:-.5px}.brandmark{width:40px;height:40px;background:#D93036;border-radius:13px;display:grid;place-items:center;color:#F8F7F2;font-size:16px;font-weight:900;letter-spacing:-1px}.brand small{display:block;color:var(--muted);font-weight:500;font-size:11px;letter-spacing:1.1px;text-transform:uppercase;margin-top:2px}.topnote{font-size:13px;color:var(--muted)}main{max-width:1180px;margin:auto;padding:38px 24px 72px}.hero{background:
+radial-gradient(ellipse at 90% 115%, #D93036 0%, #D93036 12%, transparent 42%),
+radial-gradient(ellipse at 5% 100%, #B9232B 0%, transparent 35%),
+radial-gradient(ellipse at 100% 0%, #F5EDE055 0%, transparent 25%),
+linear-gradient(135deg, #202124 20%, #292526 60%, #202124 100%),
+  #202124;border-radius:26px;padding:clamp(26px,5vw,52px);position:relative;overflow:hidden;display:grid;grid-template-columns:1.3fr .7fr;gap:24px;align-items:center}.hero-curves{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}.eyebrow{font-size:11px;letter-spacing:1.8px;text-transform:uppercase;color:#F5EDE0;font-weight:800}
+
+.hero h1{
+  font-size:clamp(30px,4vw,49px);
+  letter-spacing:-1.8px;
+  line-height:1.05;
+  margin:14px 0;
+  color:#F8F7F2;
+}
+.hero h1 .accent-title{
+  color:#D93036;
+}
+.hero p{
+color:#d5e3dd;max-width:580px;line-height:1.65;margin:0}
+.hero-art{
+  position:relative;
+  z-index:1;
+  justify-self:end;
+  width:100%;
+  max-width:350px;
+  min-height:100px;
+  border:1px solid #ffffff45;
+  border-radius:22px;
+  overflow:hidden;
+  padding:18px;
+  display:flex;
+  align-items:center;
+  gap:14px;
+    transition:transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+  cursor:pointer;
+  background:linear-gradient(
+    135deg,
+    #ffffff30 0%,
+    #ffffff12 45%,
+    #ffffff08 100%
+  );
+  -webkit-backdrop-filter:blur(22px) saturate(160%);
+  backdrop-filter:blur(22px) saturate(160%);
+  box-shadow:
+    inset 0 1px 1px #ffffff60,
+    inset 0 -1px 1px #ffffff10,
+    0 12px 35px #00000025;
+}
+
+.hero-art::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  border-radius:inherit;
+  background:linear-gradient(
+    115deg,
+    transparent 20%,
+    #ffffff18 40%,
+    #ffffff45 50%,
+    #ffffff12 60%,
+    transparent 80%
+  );
+  transform:translateX(-100%);
+  transition:transform .7s ease;
+  pointer-events:none;
+  z-index:0;
+}
+
+.hero-art:hover::before{
+  transform:translateX(100%);
+}.hero-art:hover{
+  transform:translateY(-5px) scale(1.02);
+  border-color:#ffffff80;
+  box-shadow:
+    inset 0 1px 1px #ffffff80,
+    0 18px 42px #00000035;
+}
+.hero-art-icon{width:44px;height:44px;flex-shrink:0;border-radius:13px;background:#D93036;color:#F8F7F2;font-size:30px;font-weight:400;display:grid;place-items:center;line-height:1}
+.hero-art-copy{display:flex;flex-direction:column;gap:6px;flex:1;min-width:0}
+.hero-art-copy strong{color:#F8F7F2;font-size:13px;font-weight:750;line-height:1.3}
+.hero-art-copy span{color:#D5D5D7;font-size:11px;line-height:1.4}
+.hero-art-arrow{color:#F8F7F2;font-size:25px;line-height:1;flex-shrink:0}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:20px 0 30px}.stat{background:#FFFFFF;border:1px solid #E7E3DC;border-radius:17px;padding:18px 20px;display:flex;gap:13px;align-items:center}.stat-icon{width:42px;height:42px;border-radius:13px;background:#F5EDE0;color:#202124;display:grid;place-items:center;font-size:19px}.stat strong{display:block;font-size:24px;letter-spacing:-1px}.stat small{color:var(--muted);font-size:12px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin:32px 0 15px}.section-head h2{font-size:22px;letter-spacing:-.7px;margin:0}.section-head p{margin:5px 0 0;color:var(--muted);font-size:13px}.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 0 24px}.tab{border:1px solid var(--line);background:white;padding:18px;border-radius:17px;text-align:left;display:flex;gap:13px;align-items:center;color:var(--ink);transition:.2s}.tab:hover,.tab.active{border-color:#D93036;background:#FDF1F1;box-shadow:0 4px 16px #D9303608}.tab .tabicon{height:44px;width:44px;border-radius:14px;background:#F5EDE0;color:#202124;display:grid;place-items:center;font-size:20px;flex-shrink:0}.tab.active .tabicon{background:#D93036;color:#F8F7F2}.tab strong{display:block;font-size:14px}.tab small{display:block;color:var(--muted);font-size:12px;margin-top:4px;line-height:1.4}.panel{background:#FFFFFF;border:1px solid #E7E3DC;border-radius:22px;padding:clamp(18px,3vw,30px);box-shadow:0 14px 40px #20212408}.panel-title{display:flex;justify-content:space-between;gap:12px;align-items:start;margin-bottom:22px}.panel-title h3{font-size:19px;margin:0;letter-spacing:-.5px}.panel-title p{font-size:13px;color:var(--muted);margin:6px 0 0}.pill{font-size:11px;padding:7px 10px;border-radius:999px;background:#F5EDE0;color:#202124;font-weight:700;white-space:nowrap}.formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}.field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}.field label{font-size:12px;font-weight:750;color:#344640}.field label span{color:#9aa6a0;font-weight:500}.field input,.field select,.field textarea,.searchbox input{width:100%;border:1px solid #E7E3DC;background:#F8F7F2;border-radius:11px;padding:12px 13px;outline:none;color:#202124;transition:.15s}.field textarea{min-height:95px;resize:vertical}.field input:focus,.field select:focus,.field textarea:focus,.searchbox input:focus{border-color:#D93036;box-shadow:0 0 0 3px #D9303618}.hint{font-size:11px;color:var(--muted);line-height:1.4}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.btn{border:0;border-radius:11px;padding:12px 17px;font-weight:750;font-size:13px;display:inline-flex;gap:8px;align-items:center;justify-content:center}.btn-primary{background:#D93036;color:#F8F7F2}.btn-primary:hover{background:#B9232B}.btn-secondary{background:#F5EDE0;color:#202124;border:1px solid #E7E3DC}.btn:disabled{opacity:.55;cursor:wait}.searchbar{display:grid;grid-template-columns:1fr 180px 180px;gap:10px;margin-bottom:14px}.searchbox{position:relative}.searchbox input{padding-left:42px}.searchbox span{position:absolute;left:14px;top:11px;color:#75847d}.searchbar select{border:1px solid #E7E3DC;border-radius:11px;padding:12px;background:#F8F7F2;color:#202124;min-width:0}.resultline{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--muted);margin:15px 0}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.resource{border:1px solid var(--line);border-radius:16px;padding:18px;background:linear-gradient(115deg,var(--card-bg,#fff) 0%,#FFFDFB 100%);display:flex;flex-direction:column;min-height:225px;transition:.2s}.resource:hover{transform:translateY(-3px);box-shadow:0 14px 32px #20212412;border-color:#D9303660}
+.resource.level-a1{--card-bg:var(--a1-bg);--level-color:var(--a1);--level-text:#FFFFFF}
+.resource.level-a2{--card-bg:var(--a2-bg);--level-color:var(--a2);--level-text:#174D4D}
+.resource.level-b1{--card-bg:var(--b1-bg);--level-color:var(--b1);--level-text:#FFFFFF}
+.resource.level-b2{--card-bg:var(--b2-bg);--level-color:var(--b2);--level-text:#FFFFFF}
+.resource.level-c1{--card-bg:var(--c1-bg);--level-color:var(--c1);--level-text:#FFFFFF}.resource-top{display:flex;justify-content:space-between;gap:8px;align-items:center}.level{font-size:10px;font-weight:800;letter-spacing:.6px;background:var(--level-color,#F5EDE0);color:var(--level-text,#202124);border-radius:7px;padding:6px 8px}.classno{font-size:11px;color:var(--muted)}.resource h4{margin:14px 0 7px;font-size:16px;letter-spacing:-.3px;line-height:1.3}.resource p{margin:0;color:var(--muted);font-size:12px;line-height:1.55;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.tag{font-size:10px;border:1px solid #E7E3DC;border-radius:6px;padding:5px 7px;color:#6B6B70;background:#F8F7F2}.resource-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;border-top:1px solid #edf0ed;margin-top:auto;padding-top:13px;font-size:11px;color:var(--muted)}.resource-foot a{color:#D93036;text-decoration:none;font-weight:800}.resource-foot a:hover{text-decoration:underline}.empty{padding:42px 18px;text-align:center;color:var(--muted);border:1px dashed #d5ded6;border-radius:15px;grid-column:1/-1}.empty b{display:block;color:var(--ink);margin-bottom:5px}
+.toast{
+  position:fixed;
+  right:20px;
+  bottom:20px;
+  background:#202124;
+  color:#F8F7F2;
+  padding:16px 20px;
+  border:1px solid #ffffff20;
+  border-radius:14px;
+  overflow:hidden;
+  box-shadow:0 12px 30px #0003;
+  z-index:1000;
+  max-width:350px;
+  font-size:13px;
+  line-height:1.5;
+  display:none;
+}
+.toast::before{
+  content:"";
+  position:absolute;
+  top:0;
+  left:0;
+  width:100%;
+  height:3px;
+  background:#D93036;
+  border-radius:14px 14px 0 0;
+}
+
+.toast{
+  display:none;
+  align-items:center;
+  gap:12px;
+}
+
+.toast.show{
+  display:flex;
+  animation:toastIn .25s ease-out;
+}
+
+.toast-icon{
+  width:34px;
+  height:34px;
+  flex-shrink:0;
+  display:grid;
+  place-items:center;
+  border-radius:50%;
+  font-size:18px;
+  font-weight:800;
+  background:#39845A25;
+  color:#65C98A;
+}
+
+.toast-content{
+  display:flex;
+  flex-direction:column;
+  gap:3px;
+  flex:1;
+  min-width:0;
+}
+
+.toast-title{
+  font-size:13px;
+  font-weight:750;
+  color:#F8F7F2;
+}
+
+.toast-message{
+  font-size:12px;
+  color:#D5D5D7;
+  overflow-wrap:anywhere;
+}
+
+.toast-close{
+  flex-shrink:0;
+  border:0;
+  background:transparent;
+  color:#B9B9BE;
+  font-size:22px;
+  line-height:1;
+  padding:4px;
+  border-radius:6px;
+}
+
+.toast-close:hover{
+  background:#FFFFFF15;
+  color:#FFFFFF;
+}
+
+.toast.toast-error .toast-icon{
+  background:#D9303625;
+  color:#FF777C;
+}
+
+@keyframes toastIn{
+  from{opacity:0;transform:translateY(8px)}
+  to{opacity:1;transform:translateY(0)}
+}
+.toast.show{display:flex}.footer{padding:25px 0 0;color:#829089;font-size:11px;display:flex;justify-content:space-between;gap:12px}.statusdot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#b7c4bc;margin-right:6px}.statusdot.live{background:#42a777}.hidden{display:none!important}@media(max-width:760px){main{padding:22px 15px 50px}.hero{grid-template-columns:1fr}.hero-art{display:none}.stats{gap:8px}.stat{padding:13px;gap:8px}.stat-icon{display:none}.stat strong{font-size:21px}.tabs{grid-template-columns:1fr;gap:8px}.tab{padding:13px}.searchbar{grid-template-columns:1fr 1fr}.searchbox{grid-column:1/-1}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.topnote{display:none}.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}}@media(max-width:480px){.cards{grid-template-columns:1fr}.stats{grid-template-columns:repeat(3,minmax(0,1fr))}.stat small{font-size:10px}.stat strong{font-size:18px}.section-head{align-items:start;flex-direction:column}.footer{flex-direction:column}}
+</style></head>
+<body><div class="app">
+<header class="topbar"><div class="brand"><div class="brandmark">SR</div><div>Smart Resource Hub<small>English teaching · Shared ideas</small></div></div><div class="topnote">A better class starts with a shared idea.</div></header>
+<main>
+<section class="hero"><svg class="hero-curves" viewBox="0 0 1200 420" preserveAspectRatio="none" aria-hidden="true">
+  <path d="M450 420 C650 330 720 470 920 350 S1120 270 1200 220 L1200 420 Z" fill="#D93036" opacity=".75"/>
+  <path d="M600 420 C760 340 850 430 1000 330 S1140 290 1200 260 L1200 420 Z" fill="#B9232B" opacity=".8"/>
+  <path d="M760 0 C850 80 780 160 930 210 S1090 260 1200 180 L1200 0 Z" fill="#F5EDE0" opacity=".22"/>
+  <path d="M500 420 C680 360 760 410 920 390 S1100 350 1200 330" fill="none" stroke="#F5EDE0" stroke-width="2" opacity=".35"/>
+</svg><div><div class="eyebrow">Your team's teaching library</div><h1>Great resources.<br><span class="accent-title">Better lessons.</span></h1><p>Un espacio colaborativo para descubrir, compartir y reutilizar recursos que hacen que cada clase de inglés sea más dinámica.</p></div><div class="hero-art" id="shareResourceCard" role="button" tabindex="0" aria-label="Agregar un recurso">
+  <div class="hero-art-icon">+</div>
+  <div class="hero-art-copy">
+    <strong>Share a new resource</strong>
+    <span>Add your ideas, activities or materials to help the team.</span>
+  </div>
+  <span class="hero-art-arrow">›</span>
+</div></section>
+<section class="stats"><div class="stat"><div class="stat-icon">▤</div><div><strong id="totalCount">0</strong><small>Recursos compartidos</small></div></div><div class="stat"><div class="stat-icon">◉</div><div><strong id="levelCount">5</strong><small>Niveles de inglés</small></div></div><div class="stat"><div class="stat-icon">↗</div><div><strong id="authorCount">0</strong><small>Profesores colaboradores</small></div></div></section>
+<div class="section-head"><div><h2>¿Qué quieres hacer hoy?</h2><p>Elige una opción para comenzar.</p></div><span class="pill"><span class="statusdot" id="statusDot"></span><span id="connectionText">Modo de demostración</span></span></div>
+<nav class="tabs"><button class="tab active" data-view="search"><span class="tabicon">⌕</span><span><strong>Buscar un recurso</strong><small>Encuentra por tema, clase, nivel o autor.</small></span></button><button class="tab" data-view="add"><span class="tabicon">＋</span><span><strong>Agregar un recurso</strong><small>Comparte una herramienta con el equipo.</small></span></button><button class="tab" data-view="all"><span class="tabicon">▦</span><span><strong>Explorar biblioteca</strong><small>Descubre todos los recursos disponibles.</small></span></button></nav>
+<section id="searchPanel" class="panel"><div class="panel-title"><div><h3>Encuentra tu próxima actividad</h3><p>Busca por palabra clave o combina filtros para afinar los resultados.</p></div><span class="pill">SEARCH</span></div><div class="searchbar"><div class="searchbox"><span>⌕</span><input id="query" placeholder="Ej. present perfect, prices, speaking…" aria-label="Buscar recursos"></div><select id="filterLevel" aria-label="Filtrar por nivel"><option value="">Todos los niveles</option><option>A1</option><option>A2</option><option>B1</option><option>B2</option><option>C1</option></select><select id="filterClass" aria-label="Filtrar por clase"><option value="">Todas las clases</option></select></div><div class="searchbar" style="grid-template-columns:1fr 1fr"><select id="filterAuthor" aria-label="Filtrar por autor"><option value="">Todos los autores</option></select><select id="filterTopic" aria-label="Filtrar por tema"><option value="">Todos los temas</option></select></div><div class="resultline"><span id="resultCount">0 recursos</span><button class="btn btn-secondary" id="clearFilters" style="padding:7px 10px">Limpiar filtros ↺</button></div><div id="searchCards" class="cards"></div></section>
+<section id="addPanel" class="panel hidden"><div class="panel-title"><div><h3>Comparte un recurso</h3><p>Ayuda a otro profesor a descubrir una nueva forma de enseñar.</p></div><span class="pill">CONTRIBUTE</span></div><form id="resourceForm"><div class="formgrid"><div class="field"><label for="name">Nombre del recurso *</label><input id="name" required maxlength="100" placeholder="Ej. Past Simple Challenge"></div><div class="field"><label for="url">Enlace del recurso *</label><input id="url" type="url" required placeholder="https://…"><span class="hint">Pega un enlace público o uno compartido con tu equipo.</span></div><div class="field"><label for="level">Nivel de inglés *</label><select id="level" required><option value="">Selecciona un nivel</option><option>A1</option><option>A2</option><option>B1</option><option>B2</option><option>C1</option></select></div><div class="field"><label for="classNumber">Número de clase *</label><input id="classNumber" type="number" min="1" max="200" required placeholder="Ej. 24"></div><div class="field"><label for="topic">Tema de la clase *</label><input id="topic" required maxlength="100" placeholder="Ej. Asking about prices"></div><div class="field"><label for="author">Autor / profesor *</label><input id="author" required maxlength="80" placeholder="Tu nombre"></div><div class="field full"><label for="description">Descripción breve *</label><textarea id="description" required maxlength="400" placeholder="¿Qué hacen los estudiantes? ¿Cómo puedes usar este recurso en clase?"></textarea><span class="hint">Máximo 400 caracteres. Describe el objetivo o la dinámica en pocas palabras.</span></div></div><div class="actions"><button class="btn btn-primary" id="submitBtn" type="submit">＋ Guardar recurso</button><button class="btn btn-secondary" type="reset">Limpiar formulario</button></div><p class="hint" style="margin-top:14px">Al enviar, el recurso se añadirá al banco compartido cuando la conexión con Google Sheets esté configurada.</p></form></section>
+<section id="allPanel" class="panel hidden"><div class="panel-title"><div><h3>La biblioteca completa</h3><p>Explora las ideas compartidas por el equipo docente.</p></div><span class="pill">LIBRARY</span></div><div class="searchbar"><div class="searchbox"><span>⌕</span><input id="allQuery" placeholder="Buscar en toda la biblioteca…" aria-label="Buscar en toda la biblioteca"></div><select id="allLevel"><option value="">Todos los niveles</option><option>A1</option><option>A2</option><option>B1</option><option>B2</option><option>C1</option></select><select id="sortOrder"><option value="new">Más recientes</option><option value="name">Nombre A–Z</option><option value="class">Número de clase</option></select></div><div class="resultline"><span id="allCount">0 recursos</span><span>Enlaces externos ↗</span></div><div id="allCards" class="cards"></div></section>
+<div class="footer"><span>Smart Resource Hub · Built for teachers, powered by sharing.</span><span>Prototipo inicial · <span id="footerMode">datos de ejemplo</span></span></div>
+</main>
+<div class="toast" id="toast" role="status">
+  <span class="toast-icon" id="toastIcon" aria-hidden="true">✓</span>
+  <div class="toast-content">
+    <strong class="toast-title" id="toastTitle">Notificación</strong>
+    <span class="toast-message" id="toastMessage"></span>
+  </div>
+  <button class="toast-close" id="toastClose" type="button" aria-label="Cerrar notificación">×</button>
+</div>
+</div>
+<script>
+/* CONFIGURATION: paste your deployed Google Apps Script Web App URL below. */
+const API_URL = "https://script.google.com/a/macros/smartidiomas.edu.co/s/AKfycby9v35WSOhyN9yTmYUYJhrK-qtD4viIY_aIJtrq3hUrgSRjeRCSTrLFuoSyXRv1Y_XnHw/exec";
+const demoResources = [
+ {id:"d1",name:"Price Detective",url:"https://wordwall.net/",level:"A1",topic:"Prices and shopping",classNumber:10,description:"A quick interactive game to practise asking and answering questions about prices with everyday objects.",author:"Teacher Team",createdAt:"2026-10-20"},
+ {id:"d2",name:"How do you get there?",url:"https://www.baamboozle.com/",level:"A2",topic:"Directions and transportation",classNumber:24,description:"A team-based speaking activity to ask for and give directions using familiar places around town.",author:"Teacher Team",createdAt:"2026-10-19"},
+ {id:"d3",name:"Two Truths and a Lie",url:"https://quizizz.com/",level:"B1",topic:"Past experiences",classNumber:18,description:"Students create statements and ask follow-up questions to practise speaking and listening in pairs.",author:"Academic Team",createdAt:"2026-10-18"},
+ {id:"d4",name:"Connect Your Ideas",url:"https://www.baamboozle.com/",level:"B2",topic:"Linkers and connectors",classNumber:32,description:"A collaborative challenge for connecting opinions, giving reasons and extending spoken answers.",author:"Academic Team",createdAt:"2026-10-17"},
+ {id:"d5",name:"Debate Cards: Modern Life",url:"https://kahoot.com/",level:"C1",topic:"Critical thinking and debate",classNumber:41,description:"Discussion prompts that help students develop a position, support claims and respond to counterarguments.",author:"Teacher Team",createdAt:"2026-10-16"},
+ {id:"d6",name:"Find Someone Who…",url:"https://www.gamestolearnenglish.com/",level:"A2",topic:"Habits and routines",classNumber:7,description:"A mingle activity that encourages learners to ask classmates questions and report what they discover.",author:"Academic Team",createdAt:"2026-10-15"}
+];
+let resources=[], mode="loading", activeView="search";
+const $=id=>document.getElementById(id); const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function cleanUrl(s){try{let u=new URL(s);return ['http:','https:'].includes(u.protocol)?u.href:null}catch{return null}}
+function renderStats(){ $('totalCount').textContent=resources.length; $('authorCount').textContent=new Set(resources.map(r=>r.author.trim()).filter(Boolean)).size; $('levelCount').textContent=new Set(resources.map(r=>r.level)).size||5; }
+function resourceCard(r){
+  let safe=cleanUrl(r.url);
+  const level=String(r.level||'').toUpperCase().trim();
+  const levelClass=`level-${level.toLowerCase()}`;
+
+  return `<article class="resource ${levelClass}">
+    <div class="resource-top">
+      <span class="level">${esc(level||r.level)}</span>
+      <span class="classno">CLASS ${esc(r.classNumber)}</span>
+    </div>
+    <h4>${esc(r.name)}</h4>
+    <p>${esc(r.description)}</p>
+    <div class="tags">
+      <span class="tag">${esc(r.topic)}</span>
+    </div>
+    <div class="resource-foot">
+      <span>By ${esc(r.author)}</span>
+      ${safe?`<a href="${esc(safe)}" target="_blank" rel="noopener noreferrer">Abrir recurso ↗</a>`:'<span>Enlace no válido</span>'}
+    </div>
+  </article>`;
+}
+function fillSelect(id,values,label){let el=$(id),old=el.value;el.innerHTML=`<option value="">${label}</option>`+values.map(v=>`<option value="${esc(v)}">${esc(v)}</option>`).join('');if(values.includes(old))el.value=old}
+function updateFilters(){fillSelect('filterClass',[...new Set(resources.map(r=>String(r.classNumber)))].sort((a,b)=>+a-+b),'Todas las clases');fillSelect('filterAuthor',[...new Set(resources.map(r=>r.author).filter(Boolean))].sort(),'Todos los autores');fillSelect('filterTopic',[...new Set(resources.map(r=>r.topic).filter(Boolean))].sort(),'Todos los temas')}
+function renderSearch(){let q=$('query').value.toLowerCase().trim(),level=$('filterLevel').value,cl=$('filterClass').value,author=$('filterAuthor').value,topic=$('filterTopic').value;let list=resources.filter(r=>(!q||[r.name,r.topic,r.description,r.author,r.level,String(r.classNumber)].some(v=>String(v).toLowerCase().includes(q)))&&(!level||r.level===level)&&(!cl||String(r.classNumber)===cl)&&(!author||r.author===author)&&(!topic||r.topic===topic));$('resultCount').textContent=`${list.length} ${list.length===1?'recurso':'recursos'}`;$('searchCards').innerHTML=list.length?list.map(resourceCard).join(''):'<div class="empty"><b>No encontramos recursos con esos filtros.</b>Prueba con otra palabra o limpia los filtros.</div>';}
+function renderAll(){let q=$('allQuery').value.toLowerCase().trim(),level=$('allLevel').value,sort=$('sortOrder').value;let list=resources.filter(r=>(!q||[r.name,r.topic,r.description,r.author,r.level,String(r.classNumber)].some(v=>String(v).toLowerCase().includes(q)))&&(!level||r.level===level));list.sort((a,b)=>sort==='name'?a.name.localeCompare(b.name):sort==='class'?a.classNumber-b.classNumber:String(b.createdAt||'').localeCompare(String(a.createdAt||'')));$('allCount').textContent=`${list.length} ${list.length===1?'recurso':'recursos'}`;$('allCards').innerHTML=list.length?list.map(resourceCard).join(''):'<div class="empty"><b>La biblioteca está esperando nuevas ideas.</b>Agrega el primer recurso o cambia la búsqueda.</div>';}
+function render(){renderStats();updateFilters();renderSearch();renderAll()}
+
+let toastTimer;
+
+function showToast(message, type = 'success') {
+  const toast = $('toast');
+  const icon = $('toastIcon');
+  const title = $('toastTitle');
+  const messageElement = $('toastMessage');
+
+  clearTimeout(toastTimer);
+
+  toast.classList.remove('toast-success', 'toast-error');
+  toast.classList.add(type === 'error' ? 'toast-error' : 'toast-success');
+
+  icon.textContent = type === 'error' ? '!' : '✓';
+  title.textContent = type === 'error' ? 'No se pudo completar' : '¡Todo listo!';
+  messageElement.textContent = message;
+
+  toast.classList.add('show');
+
+  toastTimer = setTimeout(() => {
+    toast.classList.remove('show');
+  }, 4200);
+}
+
+$('toastClose').addEventListener('click', () => {
+  clearTimeout(toastTimer);
+  $('toast').classList.remove('show');
+});
+function setView(view){activeView=view;document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.view===view));['search','add','all'].forEach(v=>$(v+'Panel').classList.toggle('hidden',v!==view));if(view==='all')renderAll();if(view==='search')renderSearch()}
+document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>setView(b.dataset.view)));
+const shareCard = document.getElementById('shareResourceCard');
+
+shareCard.addEventListener('click', () => {
+  setView('add');
+  document.getElementById('addPanel').scrollIntoView({
+    behavior: 'smooth',
+    block: 'start'
+  });
+});
+['query','filterLevel','filterClass','filterAuthor','filterTopic'].forEach(id=>$(id).addEventListener('input',renderSearch));$('clearFilters').addEventListener('click',()=>{['query','filterLevel','filterClass','filterAuthor','filterTopic'].forEach(id=>$(id).value='');renderSearch()});['allQuery','allLevel','sortOrder'].forEach(id=>$(id).addEventListener('input',renderAll));
+async function api(action,data){if(!API_URL)return null;let res=await fetch(API_URL,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({action,...data})});if(!res.ok)throw new Error('No se pudo conectar con Google Sheets.');return await res.json()}
+$('resourceForm').addEventListener('submit',async e=>{e.preventDefault();let url=cleanUrl($('url').value.trim());if(!url){showToast('Ingresa un enlace válido que comience con https://', 'error');return}let item={name:$('name').value.trim(),url,level:$('level').value,classNumber:Number($('classNumber').value),topic:$('topic').value.trim(),description:$('description').value.trim(),author:$('author').value.trim()};if(!item.name||!item.level||!item.classNumber||!item.topic||!item.description||!item.author){showToast('Completa todos los campos obligatorios.', 'error');return}let btn=$('submitBtn');btn.disabled=true;btn.textContent='Guardando…';try{if(API_URL){let result=await api('add',item);if(!result||!result.success)throw new Error(result?.error||'No se pudo guardar.');item.id=result.id||Date.now().toString();item.createdAt=new Date().toISOString().slice(0,10);resources.unshift(item);showToast('¡Recurso guardado en el banco compartido!')}else{item.id='local-'+Date.now();item.createdAt=new Date().toISOString().slice(0,10);resources.unshift(item);showToast('Recurso agregado a esta demostración. Para compartirlo entre profesores, conecta Google Sheets.')} $('resourceForm').reset();render();setView('search')}catch(err){showToast(err.message||'Ocurrió un error al guardar.', 'error')}finally{btn.disabled=false;btn.textContent='＋ Guardar recurso'}});
+async function loadResources(){
+  $('connectionText').textContent='Cargando recursos…';
+  $('footerMode').textContent='cargando biblioteca';
+  $('searchCards').innerHTML=
+    '<div class="empty"><b>Cargando recursos…</b>Estamos consultando la biblioteca compartida.</div>';
+  $('allCards').innerHTML=
+    '<div class="empty"><b>Cargando recursos…</b>Estamos consultando la biblioteca compartida.</div>';
+
+  if(!API_URL){
+    mode='demo';
+    resources=[...demoResources];
+    $('connectionText').textContent='Modo de demostración';
+    $('footerMode').textContent='datos de ejemplo';
+    render();
+    return;
+  }
+
+  try{
+    const result=await api('list',{});
+
+    if(!result||!result.success){
+      throw new Error('No se pudo leer la hoja de cálculo.');
+    }
+
+    resources=Array.isArray(result.resources)
+      ? result.resources
+      : [];
+
+    mode='live';
+    $('connectionText').textContent='Google Sheets conectado';
+    $('statusDot').classList.add('live');
+    $('footerMode').textContent='Google Sheets conectado';
+    render();
+
+  }catch(error){
+    resources=[];
+    mode='error';
+    $('connectionText').textContent='Error de conexión';
+    $('statusDot').classList.remove('live');
+    $('footerMode').textContent='error de conexión';
+    render();
+    showToast('No pudimos cargar los recursos. Recarga la página e inténtalo de nuevo.', 'error');
+  }
+}
+
+loadResources();</script></body></html>
