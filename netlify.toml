@@ -1,0 +1,5 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# Plain static HTML: there is nothing to install or compile, so no build command.
+[build]
+  publish = "teacher-resource-bank"
